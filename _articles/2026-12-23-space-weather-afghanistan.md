@@ -4,6 +4,9 @@ date: "2026-12-23"
 author: "د. عمرو حمادة"
 category: "الطقس الفضائي"
 summary: "قراءة علمية في العلاقة المحتملة بين اضطرابات الأيونوسفير والاتصالات."
+thumbnail: "/assets/articles/space-weather-afghanistan/image2.png"
+thumbnail_alt: "تأثير فقاعات البلازما في الاتصالات الراديوية"
+thumbnail_fit: "contain"
 ---
 
 
