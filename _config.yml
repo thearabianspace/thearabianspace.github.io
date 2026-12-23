@@ -1,0 +1,27 @@
+title: "المنتدى العربي لعلوم الطقس الفضائي"
+url: "https://thearabianspace.github.io"
+baseurl: ""
+lang: ar
+timezone: UTC
+markdown: kramdown
+collections:
+  newsletters:
+    output: true
+    permalink: /newsletter/:name/
+  articles:
+    output: true
+    permalink: /articles/:name/
+defaults:
+  - scope:
+      path: ""
+      type: newsletters
+    values:
+      layout: issue
+  - scope:
+      path: ""
+      type: articles
+    values:
+      layout: article
+exclude:
+  - README.md
+  - editorial

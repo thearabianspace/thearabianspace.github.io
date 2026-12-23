@@ -1,0 +1,4 @@
+---
+layout: publication
+---
+<div class="masthead"><div class="wrap"><a href="/newsletter/">النشرة الدورية</a><h1>{{ page.title | escape }}</h1><div class="meta">{% if page.volume %}المجلد {{ page.volume }} · {% endif %}{% if page.issue %}العدد {{ page.issue }} · {% endif %}<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y-%m-%d" }}</time></div><p class="lead">{{ page.summary | escape }}</p></div></div><div class="wrap content"><article class="prose">{% if page.cover %}<img class="cover" src="{{ page.cover | relative_url }}" alt="{{ page.cover_alt | default: page.title | escape }}">{% endif %}{% if page.pdf %}<div class="actions"><a class="button" href="{{ page.pdf | relative_url }}">قراءة نسخة PDF</a><a class="button secondary" href="{{ page.pdf | relative_url }}" download>تحميل PDF</a></div>{% endif %}{{ content }}<p><a href="/newsletter/">العودة إلى أرشيف النشرة ←</a></p></article></div>

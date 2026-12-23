@@ -1,0 +1,4 @@
+---
+layout: publication
+---
+<div class="masthead"><div class="wrap"><a href="/articles/">المقالات العلمية</a><h1>{{ page.title | escape }}</h1><div class="meta">{{ page.author | escape }}{% if page.affiliation %} · {{ page.affiliation | escape }}{% endif %} · <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%Y-%m-%d" }}</time>{% if page.category %} · {{ page.category | escape }}{% endif %}</div><p class="lead">{{ page.summary | escape }}</p></div></div><div class="wrap content"><article class="prose">{% if page.image %}<figure><img src="{{ page.image | relative_url }}" alt="{{ page.image_alt | default: page.title | escape }}">{% if page.image_credit %}<figcaption class="meta">{{ page.image_credit | escape }}</figcaption>{% endif %}</figure>{% endif %}{{ content }}<p><a href="/articles/">العودة إلى المقالات ←</a></p></article></div>
