@@ -2,6 +2,8 @@ title: "المنتدى العربي لعلوم الطقس الفضائي"
 url: "https://thearabianspace.github.io"
 baseurl: ""
 lang: ar
+newsletter_subscribe_email: "arabianspace-newsletter+subscribe@googlegroups.com"
+newsletter_group_url: "https://groups.google.com/g/arabianspace-newsletter"
 timezone: UTC
 markdown: kramdown
 collections:

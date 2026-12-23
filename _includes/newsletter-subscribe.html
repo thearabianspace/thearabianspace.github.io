@@ -1,0 +1,14 @@
+<section class="newsletter-signup" id="newsletter-subscribe" dir="rtl" aria-labelledby="newsletter-signup-title">
+  <div class="newsletter-signup-copy">
+    <span class="newsletter-signup-kicker">النشرة الدورية · اشتراك مجاني</span>
+    <h2 id="newsletter-signup-title">أخبار الفضاء والطقس الفضائي في بريدك</h2>
+    <p>استقبل كل أسبوعين أحدث الأخبار العلمية والفرص البحثية والمنح والفعاليات وملخصات النشاط الشمسي والطقس الفضائي باللغة العربية.</p>
+    <p class="newsletter-signup-note">أرسل رسالة فارغة إلى عنوان الاشتراك، ثم أكّد طلبك بالرد على رسالة التأكيد. يمكنك إلغاء الاشتراك في أي وقت.</p>
+  </div>
+  <div class="newsletter-signup-controls">
+    <a class="newsletter-signup-primary" href="mailto:{{ site.newsletter_subscribe_email | escape }}">اشترك مجانًا بالبريد الإلكتروني <span aria-hidden="true">✉</span></a>
+    <a class="newsletter-signup-secondary" href="{{ site.newsletter_group_url | escape }}">الاشتراك عبر الويب</a>
+    <p class="newsletter-signup-address"><a href="mailto:{{ site.newsletter_subscribe_email | escape }}" dir="ltr">{{ site.newsletter_subscribe_email | escape }}</a></p>
+    <p class="newsletter-signup-note">لم تصلك رسالة التأكيد؟ راجع مجلد البريد غير المرغوب فيه (Spam).</p>
+  </div>
+</section>
