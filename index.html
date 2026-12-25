@@ -54,5 +54,20 @@ footer{background:#f0f6f9;color:#4b6778;border-top:1px solid var(--line)}.image-
 <div class="pub-panel"><h3>النشرة الدورية</h3>{% assign latest_issues = site.newsletters | sort: 'date' | reverse %}{% if latest_issues.size > 0 %}<ul>{% for issue in latest_issues limit:1 %}<li><a href="{{ issue.url | relative_url }}">{{ issue.title | escape }}</a><time datetime="{{ issue.date | date: '%Y-%m-%d' }}">{{ issue.date | date: '%Y-%m-%d' }}</time></li>{% endfor %}</ul>{% else %}<p>ستُعرض أحدث إصدارات النشرة هنا فور نشرها.</p>{% endif %}<a class="button" href="/newsletter/">أرشيف النشرة ←</a></div>
 <div class="pub-panel"><h3>المقالات العلمية</h3>{% assign latest_articles = site.articles | sort: 'date' | reverse %}{% if latest_articles.size > 0 %}<ul>{% for article in latest_articles limit:3 %}<li><a href="{{ article.url | relative_url }}">{{ article.title | escape }}</a><time datetime="{{ article.date | date: '%Y-%m-%d' }}">{{ article.date | date: '%Y-%m-%d' }}</time></li>{% endfor %}</ul>{% else %}<p>ستُعرض أحدث المقالات العلمية هنا فور نشرها.</p>{% endif %}<a class="button" href="/articles/">جميع المقالات ←</a></div></div></div></section>
 <section id="join" class="join"><div class="wrap join-layout"><div><span class="label">المشاركة / 05</span><h2>ما الخبرة أو الفكرة<br>التي تود مشاركتها؟</h2><p>يمكن أن تكون مساهمتك تحليل بيانات، أو تطوير برمجيات، أو إعداد محتوى، أو ترجمة ومراجعة، أو تنظيم لقاءات. ويمكنك البدء بالتعلم والمتابعة.</p><div class="contact-box" id="contact"><h3>تواصل معنا</h3><p>للاستفسار عن المشاركة أو إرسال مقترحاتكم:</p><a class="contact-email" href="mailto:thearabianspace@gmail.com" dir="ltr">thearabianspace@gmail.com</a></div></div><div><details open><summary>هل المشاركة متاحة لغير المتخصصين؟</summary><p>نعم، المشاركة متاحة للمهتمين. تُناقش المهام بحسب الخلفية العلمية والمهارات، مع التدرج في التعلم وتحديد متطلبات كل نشاط.</p></details><details><summary>هل يمكن المشاركة في أكثر من مجموعة؟</summary><p>يمكن إبداء الاهتمام بأكثر من مسار، ثم تنسيق المساهمة بما يناسب الوقت المتاح ومتطلبات المهام.</p></details><details><summary>هل المشروعات والمواعيد نهائية؟</summary><p>المشروعات المذكورة تصورات أولية. ستُنشر التفاصيل والمواعيد عند اعتمادها؛ ولا توجد هنا دعوة لاجتماع بموعد غير مؤكد.</p></details></div></div></section>
-</main><footer><div class="wrap footer-inner"><span>المنتدى العربي لعلوم الطقس الفضائي · 2026</span><span lang="en" dir="ltr">Arab Space Weather Forum</span><a href="https://github.com/thearabianspace/thearabianspace.github.io">المستودع على GitHub</a></div><div class="wrap image-credit">الصورة الرئيسية: <a href="https://svs.gsfc.nasa.gov/4904" lang="en">NASA’s Scientific Visualization Studio</a></div></footer>
+</main><footer><div class="wrap footer-inner"><span>المنتدى العربي لعلوم الطقس الفضائي · 2026</span><span lang="en" dir="ltr">Arab Space Weather Forum</span><a href="https://github.com/thearabianspace/thearabianspace.github.io">المستودع على GitHub</a></div><div class="wrap image-credit">الصورة الرئيسية: <a href="https://svs.gsfc.nasa.gov/4904" lang="en">NASA’s Scientific Visualization Studio</a></div>
+<div id="visitor-counter" class="wrap"
+     style="display:flex;justify-content:center;align-items:center;
+     gap:12px;flex-wrap:wrap;margin-top:18px;padding-top:15px;
+     border-top:1px solid #dce8ee;font-size:13px;color:#526d7c">
+
+    <span>إجمالي زيارات الصفحة الرئيسية</span>
+
+    <img
+        src="https://hits.sh/thearabianspace.github.io.svg?view=total&amp;label=Views&amp;color=176a89&amp;labelColor=153b51&amp;style=flat"
+        alt="عداد زيارات الصفحة الرئيسية"
+        referrerpolicy="no-referrer"
+        style="height:24px;width:auto;display:block">
+</div>
+
+</footer>
 </body></html>
